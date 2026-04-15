@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Organizer – Contact Us</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Course<span>.</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="courses.html">My Courses</a>
+            <a href="add-course.html">Add Course</a>
+            <a href="contact.html" class="active">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-hero">
+            <h1>Contact Us</h1>
+            <p>Reach out for support or questions.</p>
+        </div>
+
+        <section class="content">
+
+            <!-- Info cards -->
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📧</div>
+                    <h3>Email</h3>
+                    <p>support@courseorg.edu</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Phone</h3>
+                    <p>+20 100 000 0000</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Location</h3>
+                    <p>Cairo, Egypt</p>
+                </div>
+            </div>
+
+            <!-- Contact form -->
+            <div class="form-card">
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Your name" />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" />
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="What's this about?" />
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write your message here..."></textarea>
+                    </div>
+
+                </div>
+
+                <button class="submit-btn" onclick="handleContact()">Send Message →</button>
+                <div class="success-msg" id="contactSuccess">✓ Message sent! We'll get back to you soon.</div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Course Organizer – Internet Technology Project</p>
+        <p>Built with ♥ using <a href="#">HTML & CSS</a></p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav').classList.toggle('open');
+        }
+
+        function handleContact() {
+            const name = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            if (!name || !email) {
+                alert('Please fill in your name and email.');
+                return;
+            }
+            document.getElementById('contactSuccess').style.display = 'block';
+        }
+    </script>
+</body>
+
+</html>

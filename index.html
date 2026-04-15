@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Organizer – Home</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Course<span>.</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+        <nav id="nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="courses.html">My Courses</a>
+            <a href="add-course.html">Add Course</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+
+            <!-- blobs -->
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+            <div class="blob blob-4"></div>
+            <div class="blob blob-5"></div>
+
+            <div class="hero-content">
+                <p class="hero-sub">the first step to be the best</p>
+                <h1>
+                    courses
+                    <span class="line2">Websites</span>
+                </h1>
+                <p>Organize your academic journey. Track every course, grade, and note — all in one beautifully designed
+                    space.</p>
+                <div class="btn-group">
+                    <a href="courses.html" class="btn btn-primary">View My Courses →</a>
+                    <a href="add-course.html" class="btn btn-outline">+ Add Course</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS -->
+        <div class="stats-bar">
+            <div class="stat">
+                <div class="stat-num">5+</div>
+                <div class="stat-label">Courses Tracked</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">15</div>
+                <div class="stat-label">Credit Hours</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">Organized</div>
+            </div>
+            <div class="stat">
+                <div class="stat-num">∞</div>
+                <div class="stat-label">Potential</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Course Organizer – Internet Technology Project</p>
+        <p>Built with ♥ using <a href="#">HTML & CSS</a></p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

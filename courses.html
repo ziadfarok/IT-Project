@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Organizer – My Courses</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Course<span>.</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="courses.html" class="active">My Courses</a>
+            <a href="add-course.html">Add Course</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-hero">
+            <h1>My Courses</h1>
+            <p>All your enrolled courses in one place.</p>
+        </div>
+
+        <section class="content">
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Course Name</th>
+                            <th>Instructor</th>
+                            <th>Credit Hours</th>
+                            <th>Status</th>
+                            <th>Notes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>01</td>
+                            <td>Internet Technology</td>
+                            <td>Dr. Ahmed Karim</td>
+                            <td><span class="badge badge-blue">3 hrs</span></td>
+                            <td><span class="badge badge-green">Active</span></td>
+                            <td>HTML & CSS project due April 16</td>
+                        </tr>
+                        <tr>
+                            <td>02</td>
+                            <td>Discrete Mathematics</td>
+                            <td>Dr. Sara Mohamed</td>
+                            <td><span class="badge badge-blue">3 hrs</span></td>
+                            <td><span class="badge badge-green">Active</span></td>
+                            <td>Weekly problem sets</td>
+                        </tr>
+                        <tr>
+                            <td>03</td>
+                            <td>Data Structures</td>
+                            <td>Dr. Omar Fawzi</td>
+                            <td><span class="badge badge-blue">3 hrs</span></td>
+                            <td><span class="badge badge-green">Active</span></td>
+                            <td>Mid-term next week</td>
+                        </tr>
+                        <tr>
+                            <td>04</td>
+                            <td>Calculus II</td>
+                            <td>Dr. Nadia Hassan</td>
+                            <td><span class="badge badge-blue">3 hrs</span></td>
+                            <td><span class="badge badge-red">Needs Attention</span></td>
+                            <td>Review integration by parts</td>
+                        </tr>
+                        <tr>
+                            <td>05</td>
+                            <td>Digital Logic Design</td>
+                            <td>Dr. Yusuf Tarek</td>
+                            <td><span class="badge badge-blue">3 hrs</span></td>
+                            <td><span class="badge badge-green">Active</span></td>
+                            <td>Lab report due Sunday</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Course Organizer – Internet Technology Project</p>
+        <p>Built with ♥ using <a href="#">HTML & CSS</a></p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

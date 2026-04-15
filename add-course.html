@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Organizer – Add Course</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Course<span>.</span></a>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <span></span><span></span><span></span>
+        </div>
+        <nav id="nav">
+            <a href="index.html">Home</a>
+            <a href="courses.html">My Courses</a>
+            <a href="add-course.html" class="active">Add Course</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-hero">
+            <h1>Add a Course</h1>
+            <p>Fill in the details below to track a new course.</p>
+        </div>
+
+        <section class="content">
+            <div class="form-card">
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="courseName">Course Name</label>
+                        <input type="text" id="courseName" placeholder="e.g. Internet Technology" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="instructor">Instructor</label>
+                        <input type="text" id="instructor" placeholder="e.g. Dr. Ahmed Karim" required />
+                    </div>
+
+                    <div class="form-group">
+                        <label for="credits">Credit Hours</label>
+                        <select id="credits">
+                            <option value="">Select hours</option>
+                            <option value="1">1 Hour</option>
+                            <option value="2">2 Hours</option>
+                            <option value="3">3 Hours</option>
+                            <option value="4">4 Hours</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="status">Status</label>
+                        <select id="status">
+                            <option value="active">Active</option>
+                            <option value="needs-attention">Needs Attention</option>
+                            <option value="completed">Completed</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" placeholder="Any important notes about this course..."></textarea>
+                    </div>
+
+                </div>
+
+                <button class="submit-btn" onclick="handleSubmit()">Save Course →</button>
+                <div class="success-msg" id="successMsg">✓ Course added successfully!</div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Course Organizer – Internet Technology Project</p>
+        <p>Built with ♥ using <a href="#">HTML & CSS</a></p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('nav').classList.toggle('open');
+        }
+
+        function handleSubmit() {
+            const name = document.getElementById('courseName').value.trim();
+            const instructor = document.getElementById('instructor').value.trim();
+            if (!name || !instructor) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+            document.getElementById('successMsg').style.display = 'block';
+            document.getElementById('courseName').value = '';
+            document.getElementById('instructor').value = '';
+            document.getElementById('notes').value = '';
+        }
+    </script>
+</body>
+
+</html>
